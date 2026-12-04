@@ -1,10 +1,9 @@
 ## Hi there 👋
 
-I am Revertical, a software engineer. I am best at Python, pretty good at C and C++, learning Rust and I can code a simple program in C#, Java, JavaScript, Lua, CSS and HTML. \
-Hopefully I won't need to use AI for coding now, as I am new to coding.
+I am Revertical, a software engineer. I am best at Python, pretty good at C and C++, learning Rust and I can code a simple program in C#, Java, JavaScript, Lua, CSS and HTML. 
 
 ## Status:
-I am currently becoming a normal software engineer which develops utility apps.
+I am currently developing ReverticalOS.
 <!--
 **revertical/revertical** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
